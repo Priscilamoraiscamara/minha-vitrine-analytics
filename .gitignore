@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Credenciais e variaveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Ambiente virtual Python
+.venv/
+
+# Dados coletados
+data/raw/
+data/processed/
+
+# Resultados locais
+outputs/
+
+# Cache Python
+__pycache__/
+*.pyc
