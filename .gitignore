@@ -239,3 +239,13 @@ outputs/
 # Cache Python
 __pycache__/
 *.pyc
+# Pacotes de exportacao e backups
+minha_vitrine_relatorio.zip
+*.bak
+
+# Pacotes de exportacao e backups
+minha_vitrine_relatorio.zip
+*.bak
+
+# Ambientes virtuais adicionais
+.venv-*/
