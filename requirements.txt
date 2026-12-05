@@ -10,3 +10,5 @@ matplotlib
 seaborn
 transformers
 torch
+requests
+atproto
